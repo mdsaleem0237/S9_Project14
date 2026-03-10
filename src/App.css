@@ -1,0 +1,130 @@
+/* ===== GLOBAL STYLING ===== */
+body {
+  margin: 0;
+  padding: 30px;
+  font-family: "Poppins", "Segoe UI", sans-serif;
+  background: linear-gradient(135deg, #e0f7fa, #e1bee7, #fce4ec);
+  min-height: 100vh;
+}
+
+/* ===== TABLE CONTAINER ===== */
+table {
+  width: 95%;
+  margin: auto;
+  border-collapse: collapse;
+  border-radius: 18px;
+  overflow: hidden;
+  backdrop-filter: blur(12px);
+  background: rgba(255, 255, 255, 0.75);
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.1);
+  animation: fadeSlide 0.7s ease;
+  transition: all 0.4s ease;
+}
+
+/* ===== HEADER (Colourful Gradient) ===== */
+thead {
+  background: linear-gradient(135deg, #667eea, #764ba2, #ff6ec4);
+}
+
+th {
+  padding: 16px;
+  color: #ffffff;
+  font-size: 17px;
+  font-weight: 600;
+  letter-spacing: 0.6px;
+  text-transform: uppercase;
+  border-right: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+/* ===== TABLE BODY ===== */
+td {
+  padding: 14px;
+  text-align: center;
+  font-size: 15px;
+  color: #2d3748;
+  font-weight: 500;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+  transition: all 0.35s ease;
+}
+
+/* ===== SOFT ZEBRA STRIPES (Light Colours) ===== */
+tbody tr:nth-child(odd) {
+  background: rgba(255, 255, 255, 0.8);
+}
+
+tbody tr:nth-child(even) {
+  background: rgba(245, 247, 255, 0.8);
+}
+
+/* ===== PREMIUM HOVER EFFECT ===== */
+tbody tr {
+  transition: transform 0.35s ease, box-shadow 0.35s ease, background 0.35s ease;
+}
+
+tbody tr:hover {
+  transform: translateY(-4px) scale(1.01);
+  background: linear-gradient(90deg, #e3f2fd, #f3e5f5);
+  box-shadow: 0 10px 25px rgba(100, 100, 255, 0.15);
+}
+
+/* ===== COLOURFUL COLUMN STYLING ===== */
+td:nth-child(1) {
+  font-weight: 700;
+  color: #5a67d8; /* ID - Indigo */
+}
+
+td:nth-child(3) {
+  font-weight: 700;
+  color: #00a86b; /* Price - Emerald */
+  font-size: 16px;
+}
+
+td:nth-child(4) {
+  font-weight: 700;
+  color: #ff8c00; /* Rating - Orange */
+}
+
+td:nth-child(5) {
+  color: #0284c7; /* Shipping - Blue */
+  font-weight: 600;
+}
+
+td:nth-child(6) {
+  color: #d946ef; /* Return Policy - Pink */
+  font-weight: 600;
+}
+
+/* ===== IMAGE STYLING (Elegant Hover Zoom) ===== */
+img {
+  border-radius: 12px;
+  transition: transform 0.4s ease, box-shadow 0.4s ease, rotate 0.4s ease;
+}
+
+img:hover {
+  transform: scale(1.2) rotate(2deg);
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.25);
+}
+
+/* ===== SMOOTH ENTRY ANIMATION ===== */
+@keyframes fadeSlide {
+  from {
+    opacity: 0;
+    transform: translateY(25px) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+/* ===== RESPONSIVE (Looks good on smaller screens) ===== */
+@media (max-width: 768px) {
+  th, td {
+    padding: 10px;
+    font-size: 13px;
+  }
+
+  table {
+    width: 100%;
+  }
+}
